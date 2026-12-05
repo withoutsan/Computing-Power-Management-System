@@ -1,0 +1,20 @@
+name: campus-compute
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: compute
+      POSTGRES_USER: compute
+      POSTGRES_PASSWORD: ${COMPUTE_DB_PASSWORD:?Run the local setup first}
+    ports:
+      - "127.0.0.1:${COMPUTE_DB_PORT:-55432}:5432"
+    volumes:
+      - compute_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U compute -d compute"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  compute_data:
