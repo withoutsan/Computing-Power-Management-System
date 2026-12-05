@@ -18,7 +18,7 @@ def reserve(data:Reservation,user=Depends(member),c=Depends(db)):
     now=datetime.now(timezone.utc)
     if data.starts < now-timedelta(minutes=1) or data.ends<=max(now,data.starts):
         fail(422,"请选择当前或未来的有效时段")
-    d=c.execute("SELECT * FROM devices WHERE id=%s FOR SHARE",(data.device,)).fetchone()
+    d=c.execute("SELECT * FROM devices WHERE id=%s FOR UPDATE",(data.device,)).fetchone()
     if not d or not d["listed"]:
         fail(409,"设备已下架")
     if d["owner"]==user["id"]:
