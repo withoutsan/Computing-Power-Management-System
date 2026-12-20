@@ -1,0 +1,178 @@
+.walletOverview {
+ display:grid; grid-template-columns:1.3fr repeat(3,minmax(0,1fr)); align-items:center;
+ margin:12px 0 24px; padding:22px 0; border-block:1px solid var(--line);
+}
+.walletOverview>div {display:grid; gap:6px; padding:0 24px; border-left:1px solid var(--line)}
+.walletOverview>div:first-child {display:flex; align-items:center; gap:20px; border-left:0; padding-left:0}
+.walletOverview span {font-size:13px; color:var(--muted)}
+.walletOverview strong {font-size:23px; font-variant-numeric:tabular-nums; overflow-wrap:anywhere}
+.walletBalance>div {display:grid; gap:6px}
+#topup {white-space:nowrap; font-size:14px}
+.walletActive {display:inline-block; padding:9px 12px; border-radius:7px; background:#eaf2ec; color:#285a41; font-size:13px}
+.consoleSection {margin-top:30px}
+.consoleSection .sectionHead input {width:230px; max-width:100%; font-size:14px}
+.ledgerFilters {display:flex; align-items:center; gap:8px; font-size:14px}
+.ledgerFilters button,.ledgerFilters select {padding:7px 10px; min-height:37px}
+.ledgerFilters select {min-width:110px}
+.consoleSection td {padding-block:13px}
+.consoleSection td small {display:block; margin-top:4px}
+.consoleSection td:first-child,.ledgerTable td:nth-child(2) {white-space:normal; overflow-wrap:anywhere}
+.ledgerTable th:nth-last-child(-n+2),.ledgerTable td:nth-last-child(-n+2),
+.rentalHistoryTable th:nth-last-child(-n+2),.rentalHistoryTable td:nth-last-child(-n+2) {text-align:right}
+.ledgerTable td:nth-child(3) {font-weight:600}
+.ledgerTable .credit {color:#286847}
+.rentalHistoryTable a {color:var(--green); font-weight:550}
+.rentalHistoryTable button {padding:7px 10px; font-size:13px}
+.rentalHistoryTable button+button {margin-left:6px}
+.ledgerPages {display:flex; justify-content:flex-end; align-items:center; gap:8px; margin-top:12px; font-size:13px}
+.ledgerPages span {margin-right:auto; color:var(--muted)}
+.ledgerPages button {padding:7px 12px}
+.leaseOverview {
+ display:flex; align-items:center; gap:20px; margin:0 0 22px; padding:15px 18px;
+ background:white; border:1px solid var(--line); border-radius:10px;
+}
+.leaseOverview>div {display:flex; align-items:center; gap:10px}
+.leaseOverview>div>span {color:var(--muted); font-size:13px}
+.leaseOverview>div>b {font-size:18px; font-variant-numeric:tabular-nums; overflow-wrap:anywhere}
+.leaseOverview>div:nth-child(2) {padding-left:18px; border-left:1px solid var(--line)}
+.leaseOverview>a {margin-left:auto; color:var(--green); font-size:14px}
+.fundingWarning {margin:-9px 0 18px; padding:12px 14px; color:#865036; background:#fbf2e9; border-radius:7px; font-size:14px}
+.consoleLeaseGrid {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,450px),1fr)); gap:16px}
+.consoleLease {
+ display:flex; flex-direction:column; padding:20px; background:#fff;
+ border:1px solid var(--line); border-radius:10px; overflow-wrap:anywhere;
+}
+.leaseHeading {display:flex; align-items:center; justify-content:space-between; gap:10px}
+.leaseHeading h2 {font-size:18px}
+.leaseHeading>span {padding:4px 8px; border-radius:5px; color:#275d43; background:#e8f1ea; font-size:12px; white-space:nowrap}
+.leaseSpecs {margin:8px 0 0; color:var(--muted); font-size:13px; line-height:1.8}
+.consoleFacts {
+ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px;
+ margin:16px 0; padding:16px; border-radius:8px; background:#f4f6f4;
+}
+.consoleFacts div {display:grid; gap:5px}
+.consoleFacts dt {font-size:12px; color:var(--muted)}
+.consoleFacts dd {margin:0; font-size:14px; font-weight:550; font-variant-numeric:tabular-nums; overflow-wrap:anywhere}
+.consoleLease .consoleFacts {grid-template-columns:repeat(4,minmax(0,1fr))}
+.consoleActions {display:flex; gap:8px; flex-wrap:wrap; margin-top:auto}
+.consoleActions button {font-size:13px; padding:8px 10px; min-height:36px}
+.consoleActions .stopLease {color:#8c4239; margin-left:auto}
+.consoleNote {font-size:13px; color:var(--muted)}
+.consoleLease .consoleNote {margin-bottom:14px}
+.workspaceInfo {display:flex;align-items:center;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;
+ padding:12px 0 0;margin-bottom:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.savedWorkspaces {margin-top:28px}
+.savedWorkspaces h2 {font-size:18px;margin-bottom:12px}
+.savedWorkspaces article {display:grid;grid-template-columns:minmax(0,2fr) minmax(100px,1fr) minmax(125px,1fr) auto;
+ align-items:center;gap:16px;background:white;border:1px solid var(--line);padding:18px 20px;border-radius:10px}
+.savedWorkspaces article+article {margin-top:10px}
+.savedWorkspaces article>div {display:grid;gap:5px;overflow-wrap:anywhere}
+.savedWorkspaces small {font-size:13px}
+.savedWorkspaces b {font-size:14px;font-weight:550;font-variant-numeric:tabular-nums}
+.savedWorkspaces button {font-size:14px;color:var(--green)}
+.savedWorkspaces article>.savedActions {display:flex;gap:10px}
+.savedWorkspaces [data-release] {color:#98372e}
+.savedWorkspaces [data-release]:hover {background:#fff4f2;border-color:#e8c1bb}
+.releaseWorkspace p {line-height:1.65;color:var(--muted);margin:12px 0 20px}
+.releaseWorkspace .primary {background:#ae352b;border-color:#ae352b;color:white}
+.releaseWorkspace .primary:hover {background:#902d24}
+@media(max-width:760px) {
+ .savedWorkspaces article {grid-template-columns:repeat(2,minmax(0,1fr));padding:14px;gap:14px}
+ .savedWorkspaces article>div:first-child,.savedWorkspaces .savedActions {grid-column:1/-1}
+ .savedWorkspaces article>div:nth-child(3) {text-align:right}
+ .savedActions button {flex:1}
+}
+.topupPresets {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px}
+.topupPresets button {padding:8px 4px; font-size:14px}
+@media(max-width:900px) {
+ .walletOverview {grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 0}
+ .walletOverview>div:nth-child(3) {border-left:0; padding-left:0}
+ .leaseOverview {flex-wrap:wrap}
+}
+@media(max-width:760px) {
+ .consoleSection table,.consoleSection tbody {display:block}
+ .consoleSection thead {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+ .consoleSection tr {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:6px 12px;
+  padding:14px; border-bottom:1px solid var(--line);
+ }
+ .consoleSection tr:last-child {border-bottom:0}
+ .consoleSection td {padding:0; border:0; font-size:13px}
+ .consoleSection td:first-child {grid-row:1; grid-column:1}
+ .consoleSection td:nth-child(2) {grid-row:2; grid-column:1; color:var(--muted); font-size:12px}
+ .consoleSection td small {margin-top:3px}
+ .ledgerTable td:nth-child(3) {grid-column:2; grid-row:1; font-size:15px}
+ .ledgerTable td:last-child {font-size:12px; color:var(--muted)}
+ .ledgerTable td:last-child::before {content:"余额 "}
+ .rentalHistoryTable td:nth-child(3) {grid-column:1; grid-row:3; color:var(--muted); font-size:12px}
+ .rentalHistoryTable td:nth-child(4) {grid-column:2; grid-row:1; font-size:15px; font-weight:600}
+ .rentalHistoryTable td:last-child {grid-column:2; grid-row:2 / span 2}
+ .rentalHistoryTable button {padding:7px 6px}
+}
+@media(max-width:600px) {
+ .walletOverview {padding-block:16px}
+ .walletOverview>div {padding-inline:12px}
+ .walletOverview>div:first-child {gap:8px; flex-wrap:wrap}
+ .walletOverview strong {font-size:18px}
+ #topup {padding:7px 10px; font-size:13px}
+ .consoleSection .sectionHead {align-items:flex-start; flex-direction:column}
+ .consoleSection .sectionHead input {flex:2; width:100%; font-size:13px}
+ .ledgerFilters {width:100%; gap:6px; font-size:12px}
+ .ledgerFilters select {flex:1; min-width:0; padding-inline:6px}
+ #rentalStatus {flex:0 0 112px}
+ .leaseOverview {gap:10px; padding:14px}
+ .leaseOverview>div {flex-wrap:wrap}
+ .leaseOverview>div:nth-child(2) {padding:0; border:0; flex-basis:100%; order:3}
+ .leaseOverview>div>b {font-size:16px}
+ .consoleLease {padding:14px}
+ .consoleActions {display:grid; grid-template-columns:repeat(2,minmax(0,1fr))}
+ .consoleActions .primary {grid-column:1/-1}
+ .consoleActions .stopLease {margin:0}
+ .consoleLease .consoleFacts {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .consoleFacts {gap:12px; padding:12px}
+}
+
+.ledgerBill {font-size:12px; padding:0 3px; color:var(--green); background:transparent; border:none}
+.ledgerBill:hover {text-decoration:underline}
+.ledgerTable td:nth-child(2) small {display:inline-block; margin-right:4px}
+.ledgerTable td:nth-child(2) small::before {content:" · "}
+@media(max-width:760px) {
+ .ledgerTable td:nth-child(2) small::before {content:""}
+ .ledgerTable td:nth-child(2) small {display:block}
+}
+
+.meterHead,.meterSet>div,.monitorTools,.monitorPlot>div {display:flex; align-items:center; gap:8px}
+.meterHead,.monitorTools {justify-content:space-between; flex-wrap:wrap}
+.meterHead,.meterSet span,.monitorTools p,.monitorPlot small {font-size:12px; color:var(--muted)}
+.meterSet {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; margin:10px 0 20px}
+.meterSet>div {display:grid; grid-template-columns:1fr auto; align-content:start;gap:6px; font-size:13px; font-variant-numeric:tabular-nums}
+.meterSet small {grid-column:1/-1;font-size:13px;color:var(--ink)}
+.meterTrack {grid-column:1/-1; height:5px; border-radius:5px; background:#e9eeeb; overflow:hidden}
+.meterTrack i {display:block; height:100%; border-radius:inherit}
+dialog:has(.leaseMonitor) {max-width:min(880px,95vw)}
+.monitorTools {margin-bottom:20px}
+.monitorTools h3 {font-size:15px; overflow-wrap:anywhere}
+.monitorTools p {margin-top:5px}
+.monitorTools .group {font-size:13px}
+#monitorPlots {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; min-height:235px}
+.monitorPlot {border:1px solid var(--line); border-radius:10px; padding:12px}
+.monitorPlot h3 {font-size:14px; margin-right:auto}
+.monitorPlot>div {flex-wrap:wrap}
+.monitorPlot b,.monitorPlot small {font-variant-numeric:tabular-nums}
+.monitorPlot svg {display:block; width:100%}
+.monitorPlot text {font-size:12px; fill:var(--muted)}
+.meterGrid path {stroke:#e5e9e6; fill:none}
+.meterGrid path:last-child {stroke:#93a197}
+@media(max-width:760px) {
+ #monitorPlots {grid-template-columns:1fr}
+ dialog:has(.leaseMonitor) {padding:16px}
+ .monitorPlot {padding:10px}
+ .monitorTools .group {font-size:12px}
+ .monitorTools .group button {padding:8px 12px}
+}
+@media(max-width:600px) {
+ .meterSet {grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+ .monitorPlot h3 {font-size:13px}
+ .monitorPlot b {font-size:14px}
+ .monitorPlot small {font-size:11px}
+}

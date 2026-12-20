@@ -1,0 +1,96 @@
+.providerFilters,.providerActions { display:flex; gap:8px; align-items:center }
+.providerFilters input,.providerFilters select { font-size:14px }
+.providerFilters input { width:230px }
+.providerState { padding:4px 8px; font-size:12px; border-radius:6px; color:#59625f; background:#f1f3f2 }
+.providerState.ready { color:var(--green); background:#e7f3eb }
+.providerState.rented { color:#2f567f; background:#eaf2fc }
+.providerState.offline { color:#8a4536; background:#fff0e9 }
+.providerActions button { font-size:13px; padding:7px 10px }
+#statsRows td small { display:block; margin-top:6px }
+#statsRows .barTrack { width:60px }
+#statsRows td:first-child { white-space:normal; min-width:180px; overflow-wrap:anywhere }
+#modelRank .columnScroll { border-radius:12px; border:1px solid var(--line); margin:8px 0 }
+#modelRank button:hover { background:#f3f7f4 }
+#modelRank a { text-decoration:none }
+#modelRank button { overflow-wrap:anywhere }
+#weeklyModel { max-width:60vw }
+.sectionHead { flex-wrap:wrap }
+#dayCharts th,#dayCharts td {padding:10px 7px;font-size:13px}
+#dayCharts td small {display:block;font-size:11px;color:var(--muted);margin-top:3px}
+#dayCharts td b {font-weight:550}
+#dayCharts summary {margin:10px 0}
+#dayCharts .ramUnavailable {color:var(--muted);font-size:14px;margin-bottom:18px}
+@media(max-width:560px){
+ #dayCharts .axisChart text {font-size:18px}
+ #dayCharts table,#dayCharts tbody {display:block}
+ #dayCharts thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #dayCharts tr {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px;border-bottom:1px solid var(--line)}
+ #dayCharts tr:last-child {border:0}
+ #dayCharts td {padding:0;border:0;white-space:normal}
+ #dayCharts td:first-child {grid-column:1/-1;font-weight:600}
+ #dayCharts td[data-metric]::before {content:attr(data-metric);color:var(--muted);font-size:12px;margin-right:6px}
+}
+@media(max-width:740px){
+ .providerFilters { width:100% }
+ .providerFilters input { flex:1; min-width:0 }
+ #statsRows table,#statsRows tbody {display:block}
+ #statsRows thead {display:none}
+ #statsRows tr {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px 8px; padding:16px; border-bottom:1px solid var(--line)}
+ #statsRows td {padding:0; border:0; font-size:13px; white-space:normal; overflow-wrap:anywhere}
+ #statsRows td:first-child {grid-column:1/3; min-width:0}
+ #statsRows td:nth-child(2) {text-align:right}
+ #statsRows td:nth-child(3)::before,#statsRows td:nth-child(4)::before,#statsRows td:nth-child(5)::before,#statsRows td:nth-child(6)::before {display:block; color:var(--muted); font-size:12px; margin-bottom:4px}
+ #statsRows td:nth-child(3)::before {content:"单价 / 小时"}
+ #statsRows td:nth-child(4)::before {content:"出租率"}
+ #statsRows td:nth-child(5)::before {content:"已租时长"}
+ #statsRows td:nth-child(6)::before {content:"收益"}
+ #statsRows .barTrack {display:none}
+ #statsRows td:last-child {grid-column:2/4; align-self:end}
+ .providerActions {gap:6px; justify-content:flex-end}
+ .providerActions button {padding:7px 8px}
+}
+
+
+.dashboardTools{display:flex;align-items:center;gap:12px}
+.weeklyEntry{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--green);font-weight:600}
+.weeklyEntry svg{background:var(--green);border-radius:5px;padding:2px}
+#weeklyView{max-width:1152px;margin:0 auto}
+.weeklyBack{display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:14px;margin-bottom:24px}
+.weeklyHead{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}
+.weeklyHead h1{font-size:32px}
+.weeklyTools{display:flex;align-items:center;gap:10px}
+.weeklyLayout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px}
+.weeklyCharts{min-width:0;container-type:inline-size}
+.weeklyCharts section{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 18px 12px;margin-bottom:16px}
+.weekHeading{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+.weekHeading h2{font-size:18px}.weekHeading small{color:var(--muted)}
+.weekPlot{padding:24px 4px 30px 50px;font-variant-numeric:tabular-nums}
+.weekCanvas{position:relative;height:190px;display:flex}
+.weekTick{position:absolute;inset-inline:0;border-top:1px solid #e7ebe8;pointer-events:none}
+.weekTick:first-child{border-color:#aebbb5}
+.weekTick span{position:absolute;left:-8px;transform:translate(-100%,-50%);font-size:11px;color:var(--muted)}
+.weekColumn{position:relative;flex:1 1 0;min-width:0;border:0;background:transparent;padding:0;display:flex;justify-content:center;cursor:pointer}
+.weekStack{width:72%;max-width:82px;height:100%;display:flex;flex-direction:column-reverse;overflow:hidden}
+.weekSegment{display:block;width:100%;min-height:1px;transition:opacity .2s}
+.weekSegment.dim{opacity:.16}
+.weekColumn>b,.weekDate{position:absolute;font-size:11px;line-height:14px;white-space:nowrap;color:var(--muted);font-weight:500}
+.weekDate{top:calc(100% + 8px)}
+.weekColumn[aria-pressed=true]{background:#2158480c}
+.weekColumn[aria-pressed=true] .weekDate{font-weight:700;color:var(--green)}
+.weekColumn:focus-visible{outline:2px solid #4384c3}
+@container (max-width:740px){.weekPlot[data-count="12"] b{display:none}}
+@container (max-width:540px){.weekPlot[data-count="8"] b{display:none}}
+@container (max-width:480px){
+ .weekPlot{padding-left:42px}
+ .weekPlot[data-count="12"]{padding-bottom:46px}
+ .weekPlot[data-count="12"] .weekDate{top:calc(100% + 18px);transform:rotate(-90deg)}
+}
+@container (max-width:327px){
+ .weekPlot[data-count="8"]{padding-bottom:46px}
+ .weekPlot[data-count="8"] .weekDate{top:calc(100% + 18px);transform:rotate(-90deg)}
+ .weekPlot[data-count="4"] b{font-size:10px}
+}
+#weeklyDetail{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;align-self:start;position:sticky;top:18px}.periodInfo{border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:14px}.periodInfo h2{font-size:15px;font-weight:600}.periodInfo strong{font-size:28px;display:inline-block;margin-top:7px}.weeklyLegend>div{display:grid;grid-template-columns:1fr auto auto;gap:8px;color:var(--muted);font-size:12px;padding-bottom:7px}.weeklyLegend button{width:100%;display:grid;grid-template-columns:1fr auto 45px;gap:8px;align-items:center;border:0;border-top:1px solid #edf0ee;border-radius:0;padding:9px 0;text-align:left;background:transparent;font-size:12px}.weeklyLegend button[aria-pressed=true]{font-weight:650;color:var(--ink)}.weeklyLegend button i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px}.weeklyLegend button small{text-align:right}.weeklyLegend button:hover{background:#f7f9f8}
+#weeklyData{margin-top:18px}#weeklyData table small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+@media(max-width:800px){.weeklyLayout{grid-template-columns:minmax(0,1fr)}.weeklyHead{align-items:flex-start;flex-direction:column}.weeklyTools{width:100%;justify-content:space-between}.weeklyTools select{flex:1}.weeklyHead h1{font-size:27px}#weeklyDetail{position:static}.weeklyEntry{min-height:40px;padding:0 11px}}
+@media(max-width:540px){.weeklyCharts section{padding-inline:12px}.weeklyTools .group button{padding-inline:9px;font-size:14px}.weekHeading h2{font-size:16px}.weekHeading small{font-size:12px}}

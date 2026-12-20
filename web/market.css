@@ -1,0 +1,62 @@
+.marketToolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:-8px 0 24px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.marketSearch{display:flex;align-items:center;gap:8px;flex:1;max-width:440px;color:var(--muted)}
+.marketSearch svg{width:18px;height:18px;flex:0 0 18px}.marketSearch input{width:100%;border:0;background:transparent;outline:0;min-height:34px}
+.marketSort{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px}.marketSort select{min-height:34px;border-color:var(--line)}
+.marketPublishButton{background:var(--green);color:#fff;border-color:var(--green)}
+.marketCard{display:grid;grid-template-columns:minmax(210px,1.15fr) minmax(265px,1.33fr) 195px;align-items:center;gap:20px;padding:20px 22px;background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:10px;transition:border-color .15s,box-shadow .15s}
+.marketCard:hover{border-color:#b8cbc0;box-shadow:0 5px 18px #183c2a0b}.marketCard--unavailable{background:#fbfcfb}.marketCard--unavailable .marketCard__model{opacity:.72}
+.marketCard__model,.marketCard__nameLine,.marketTags,.marketCard__controls,.marketSpec,.marketDetails__identity,.marketDetails__price,.marketDetails__actions{display:flex;align-items:center}
+.marketCard__model{gap:13px;min-width:0}.marketCard__name{min-width:0}.marketCard__nameLine{gap:8px;min-width:0}.marketCard__name h3{font-size:16px;line-height:1.45;overflow-wrap:anywhere}.marketCard__name h3 strong{font-weight:650}
+.marketModelMark{width:48px;height:48px;display:grid;place-items:center;position:relative;flex:0 0 48px;color:#2e6a52;background:#e7f0ea;border-radius:9px}.marketModelMark svg{width:32px;height:32px}
+.marketTags{gap:7px;margin-top:6px;flex-wrap:wrap}.marketTag,.marketStable,.marketId{font-size:11px;line-height:18px;white-space:nowrap}.marketTag{padding:0 7px;border-radius:4px}.marketTag--live{color:#1e6647;background:#e7f3eb}.marketTag--live i{display:inline-block;width:5px;height:5px;margin-right:5px;border-radius:50%;background:#259262;vertical-align:middle}.marketTag--sim{color:#59625f;background:#eef0ef}.marketStable{padding:0 6px;border-radius:4px;color:#245d43;background:#e3f0e8}.marketId{color:var(--muted)}
+.marketCard__specs{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:12px;align-items:center}.marketSpec{display:grid;gap:4px}.marketSpec b{font-size:14px;font-weight:600}.marketSpec small{font-size:12px;overflow-wrap:anywhere}.marketDetailLink{grid-column:1/-1;width:max-content;padding:0;border:0;background:transparent;color:var(--green);font-size:12px}.marketDetailLink:hover{text-decoration:underline;background:transparent}
+.marketCard__end{display:grid;justify-items:end;gap:12px}.marketCard__price{font-variant-numeric:tabular-nums}.marketPrice{font-size:22px;font-weight:700}.marketPriceUnit{font-size:12px;color:var(--muted);margin-left:4px}.marketCard__controls{gap:6px;justify-content:flex-end}.marketCompareCheck{display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:12px;white-space:nowrap}.marketCompareCheck input{accent-color:var(--green)}.marketIconButton{width:34px;height:34px;display:grid;place-items:center;padding:7px;border-color:transparent;background:transparent;color:#69736d}.marketIconButton svg{width:18px;height:18px}.marketIconButton:hover{background:#edf2ee}.marketRentButton{min-width:86px;white-space:nowrap}.marketRentButton--ready{background:var(--green);border-color:var(--green);color:#fff}.marketRentButton--ready:hover{background:#164638}
+.marketCompareDock{position:sticky;bottom:18px;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:15px 0;padding:13px 16px;background:#1f4134;color:#fff;border-radius:10px;box-shadow:0 10px 30px #17382a30}.marketCompareDock__summary{display:grid;gap:2px}.marketCompareDock__summary span{font-size:12px;color:#d8e7df}.marketCompareDock__actions{display:flex;gap:8px}.marketCompareClear{color:#e9f2ed;background:transparent;border-color:#81a294}.marketCompareTableWrap{overflow:auto}.marketCompareTable{min-width:520px}.marketCompareTable th{width:120px;color:var(--muted);background:#f2f5f3}.marketCompareTable td,.marketCompareTable th{padding:13px;font-size:13px}
+.marketDetails{display:grid;gap:21px}.marketDetails__identity{gap:13px}.marketDetails__identity h3{font-size:18px}.marketDetails__price{justify-content:space-between;padding:14px 0;border-block:1px solid var(--line)}.marketDetails__availability{font-size:13px;color:var(--muted)}.marketDetails__availability.is-ready{color:var(--green);font-weight:650}.marketDetails__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.marketDetails__grid div{display:grid;gap:5px}.marketDetails__grid span{font-size:12px;color:var(--muted)}.marketDetails__grid strong{font-size:14px;font-weight:550}.marketDetails__actions{justify-content:flex-end;gap:10px}
+.marketQuickFilters{display:flex;align-items:center;gap:16px}.marketAdvancedFields{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:12px}.marketAdvancedFields label:not(.marketToggle){display:grid;grid-template-columns:1fr 20px;gap:5px;align-items:center;font-size:12px;color:var(--muted)}.marketAdvancedFields label:not(.marketToggle) input{grid-column:1/-1}.marketAdvancedFields label:not(.marketToggle) span{grid-column:2;grid-row:1;text-align:right;color:var(--muted);font-size:11px}.marketToggle{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink)}
+@media(max-width:1160px){.marketCard{grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:17px}.marketCard__specs{grid-column:1/-1;order:3;grid-template-columns:repeat(3,minmax(62px,1fr));padding-top:13px;border-top:1px solid #edf0ee}.marketDetailLink{grid-column:1/-1}.marketCard__end{grid-column:2;grid-row:1;align-self:start}.marketCard__controls{flex-wrap:wrap}.marketCard__price{justify-self:end}.marketPrice{font-size:19px}}
+@media(max-width:800px){.marketToolbar{margin-top:0}.marketCard{grid-template-columns:minmax(0,1fr) auto;gap:14px}.marketCard__specs{grid-column:1/-1;order:3;padding-top:13px;border-top:1px solid #edf0ee}.marketCard__end{grid-column:2;grid-row:1;align-self:start}.marketCard__controls{flex-wrap:wrap}.marketCard__price{justify-self:end}.marketQuickFilters{gap:8px}}
+@media(max-width:560px){.marketToolbar{align-items:stretch;flex-direction:column;gap:8px;padding:10px}.marketSearch{max-width:none}.marketSort{justify-content:space-between}.marketSort select{flex:1}.marketCard{padding:15px 13px}.marketCard__name h3{font-size:14px}.marketModelMark{width:40px;height:40px;flex-basis:40px}.marketModelMark svg{width:27px;height:27px}.marketCard__end{gap:7px}.marketCard__controls{gap:3px}.marketRentButton{min-width:75px;padding:7px 9px;font-size:12px}.marketCompareCheck{font-size:11px}.marketCard__specs{grid-template-columns:repeat(3,1fr);gap:8px}.marketSpec b{font-size:12px}.marketSpec small{font-size:10px}.marketDetails__grid{grid-template-columns:1fr}.marketCompareDock{align-items:stretch;flex-direction:column}.marketCompareDock__actions{justify-content:flex-end}.marketAdvancedFields{grid-template-columns:1fr}.marketQuickFilters{gap:5px}}
+
+.marketCard__specs { align-items:start }
+.marketCard__specs small { line-height:1.45 }
+.marketCard__price,.marketCard__nameLine { flex-wrap:wrap }
+.marketCard__nameLine { gap:4px 8px }
+.marketCard__model { align-items:flex-start }
+.marketRentButton,.marketPublishButton { font-size:14px; border-radius:8px; min-height:37px }
+.marketPublishButton:hover { background:#164638 }
+.marketSearch:focus-within {outline:2px solid #4384c3; border-radius:6px}
+.marketCompareCheck input,.marketToggle input { margin:0; width:14px; height:14px; accent-color:var(--green) }
+.marketAdvancedFields input[type=number] {width:100%}
+.marketFilters .filterBody {padding-top:0}
+.marketFilters .choices button {border-radius:8px}
+.marketCompareTableWrap .tableWrap {max-width:100%}
+.marketCompareTableWrap td {max-width:230px; white-space:normal; overflow-wrap:anywhere; min-width:110px}
+dialog:has(.marketCompareTableWrap) {max-width:min(860px,96vw)}
+@media(max-width:1100px) {
+ #cards {grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:800px) {
+ #cards {grid-template-columns:repeat(auto-fit,minmax(102px,1fr))}
+}
+@media(max-width:600px) {
+ .stockSummary {flex-wrap:wrap; gap:4px 10px}
+ .stockSummary > .marketQuickFilters {display:flex;gap:8px}
+ .marketQuickFilters .availabilityFilter {font-size:13px; padding-inline:0; gap:5px}
+ .marketCard {grid-template-columns:minmax(0,1fr); gap:12px}
+ .marketCard__end {grid-row:3; grid-column:1; display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px}
+ .marketCard__specs {grid-column:1; grid-row:2; grid-template-columns:1fr 1.7fr 1fr; padding:0; border:none}
+ .marketCard__specs small {font-size:12px}
+ .marketCard__model {align-items:center}
+ .marketCard__name {flex:1}
+ .marketCard__name h3 strong {font-size:15px}
+ .marketDetailLink {grid-column:1/-1; font-size:13px}
+ .marketCard__controls {gap:6px}
+ .marketCard__end .marketRentButton {font-size:13px}
+ .marketPrice {font-size:19px}
+ .marketTags {margin-top:3px}
+}
+@media(max-width:360px) {
+ #models {grid-template-columns:1fr}
+ .marketCard__end .marketRentButton {padding-inline:6px}
+}
