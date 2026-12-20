@@ -9,7 +9,7 @@ import sys
 ROOT = Path(__file__).resolve().parent
 os.chdir(ROOT)
 if not Path(".env").exists():
-    values = {key: secrets.token_urlsafe(18) for key in ("COMPUTE_DB_PASSWORD", "ADMIN_PASSWORD", "MEMBER_PASSWORD")}
+    values = {"COMPUTE_DB_PASSWORD": secrets.token_urlsafe(18)}
     with open(".env", "x", encoding="utf-8") as out:
         out.writelines(f"{key}={value}\n" for key, value in values.items())
 
@@ -20,7 +20,7 @@ def main():
     from db import connect, initialize
     with connect() as conn:
         initialize(conn)
-    print("Database ready. Local account credentials are in .env.")
+    print("Database ready. Demo accounts are listed in README.md.")
 
 if __name__ == "__main__":
     main()
